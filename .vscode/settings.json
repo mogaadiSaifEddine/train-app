@@ -1,0 +1,6 @@
+{
+    "i18n-ally.localesPaths": [
+        "quitari-next/lib/i18n",
+        "quitari-next/lib/i18n/messages"
+    ]
+}

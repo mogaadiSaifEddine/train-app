@@ -24,19 +24,21 @@
 .map-search {
   position: absolute;
   top: 12px;
-  inset-inline-start: 12px;
-  inset-inline-end: 72px; /* leaves room for the zoom control at top right */
+  /* Physical sides: the page is dir=rtl, but the search stays top left and the zoom control top right. */
+  left: 12px;
+  right: 72px; /* leaves room for the zoom control */
   z-index: 1000;
   display: grid;
   gap: 6px;
   max-width: 560px;
 }
 /* Zoom control: top right, 44x44 tap targets. */
-.leaflet-top.leaflet-right {
+.map-page .leaflet-top.leaflet-right {
   top: 12px;
-  inset-inline-end: 12px;
+  right: 12px;
 }
-.leaflet-control-zoom a {
+.map-page .leaflet-touch .leaflet-bar a,
+.map-page .leaflet-control-zoom a {
   width: 44px;
   height: 44px;
   line-height: 44px;
@@ -107,7 +109,7 @@
 .map-buttons {
   position: absolute;
   top: 112px;
-  inset-inline-end: 12px;
+  right: 12px;
   z-index: 1000;
   display: grid;
   gap: 8px;
@@ -125,7 +127,7 @@
 .map-layers {
   position: absolute;
   top: 112px;
-  inset-inline-end: 72px;
+  right: 72px;
   z-index: 1001;
   display: grid;
   gap: 4px;

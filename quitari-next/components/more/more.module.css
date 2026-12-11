@@ -3,6 +3,7 @@
   display: grid;
   gap: 20px;
   padding: 16px;
+  padding-bottom: calc(var(--shell-nav-h, 68px) + 24px);
   max-width: 560px;
   margin: 0 auto;
 }
@@ -191,6 +192,14 @@
   display: grid;
   justify-items: center;
   gap: 8px;
+  position: static;
+}
+
+/* components/map/map.css sets an unscoped .attribution to position:absolute. Once the map
+   module has loaded it stays global, and it covers the bottom nav here. The more specific
+   selector keeps the attribution in normal flow on this page only. */
+.footer :global(.attribution) {
+  position: static;
 }
 
 .version {

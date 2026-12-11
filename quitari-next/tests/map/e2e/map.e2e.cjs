@@ -23,6 +23,8 @@ const { chromium, BASE, TUNIS_0721, newTunisContext, mockServices, check, finish
     await page.waitForSelector('.marker-cluster', { timeout: 60000 });
     const clusters = await page.locator('.marker-cluster').count();
     check(results, 'clusters are shown at zoom 7', clusters > 0, `${clusters} clusters`);
+    const clusterFont = await page.locator('.marker-cluster span').first().evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+    check(results, 'cluster count font is at least 14 px', clusterFont >= 14, `${clusterFont} px`);
 
     // Fit under the shell at 390x844: no page scroll, map ends at the top of the bottom nav.
     const fit = await page.evaluate(() => {
@@ -79,6 +81,8 @@ const { chromium, BASE, TUNIS_0721, newTunisContext, mockServices, check, finish
       const cardBadge = await page.locator('.train-card .live-badge').boundingBox();
       const navTopNow = (await page.locator('.bottom-nav').boundingBox()).y;
       check(results, 'card LiveBadge is fully visible above the nav', !!cardBadge && cardBadge.y + cardBadge.height <= navTopNow && cardBadge.y >= 0);
+      // Next.js dev-only indicator (nextjs-portal) sits over the bottom-left corner in dev. Hide it so the test checks the app.
+      await page.evaluate(() => document.querySelectorAll('nextjs-portal').forEach((e) => (e.style.display = 'none')));
       const tabs = page.locator('.bottom-nav__link');
       const tabCount = await tabs.count();
       let tabsOk = tabCount >= 3;

@@ -4,8 +4,8 @@
    height stops at the top of the bottom nav. */
 .map-page {
   position: relative;
-  margin: -12px -12px 0;
-  height: calc(100dvh - var(--shell-header-h) - var(--shell-nav-h));
+  margin: -12px calc(-1 * var(--main-pad)) 0;
+  height: calc(100dvh - var(--shell-header-total) - var(--shell-nav-total));
   overflow: hidden;
 }
 .map-canvas {

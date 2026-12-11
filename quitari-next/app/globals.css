@@ -9,7 +9,32 @@
   --line: #3a5577;
   --shell-nav-h: 68px;
   --shell-header-h: 56px;
+  /* The page is drawn edge to edge (viewport-fit=cover): keep the shell clear of notches. */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --main-pad: max(12px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  /* Full heights of the fixed bars, insets included. */
+  --shell-header-total: calc(var(--shell-header-h) + var(--safe-top));
+  --shell-nav-total: calc(var(--shell-nav-h) + var(--safe-bottom));
+  /* Page titles scale between small and large phones. */
+  --title-size: clamp(1.25rem, 1rem + 1.25vw, 1.5rem);
   color-scheme: dark;
+}
+
+/* Focused fields scroll clear of the sticky header and the fixed bottom nav. */
+html {
+  scroll-padding-top: calc(var(--shell-header-total) + 8px);
+  scroll-padding-bottom: calc(var(--shell-nav-total) + 8px);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li {
+  text-wrap: pretty;
 }
 
 :focus-visible {
@@ -205,8 +230,8 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  height: var(--shell-header-h);
-  padding: 4px 12px;
+  height: var(--shell-header-total);
+  padding: calc(4px + var(--safe-top)) var(--main-pad) 4px;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
@@ -255,7 +280,7 @@ button {
   color: var(--bg);
 }
 .app-main {
-  padding: 12px 12px calc(var(--shell-nav-h) + env(safe-area-inset-bottom, 0px));
+  padding: 12px var(--main-pad) var(--shell-nav-total);
   max-width: 640px;
   margin-inline: auto;
   overflow-wrap: anywhere;
@@ -265,8 +290,9 @@ button {
   inset-inline: 0;
   bottom: 0;
   z-index: 40;
-  height: calc(var(--shell-nav-h) + env(safe-area-inset-bottom, 0px));
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  height: var(--shell-nav-total);
+  padding-bottom: var(--safe-bottom);
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
   background: #0f2644;
   border-top: 1px solid var(--line);
 }
@@ -299,29 +325,25 @@ button {
   line-height: 1.2;
 }
 
-/* Disclaimer strip */
+/* Disclaimer strip: one short paragraph with the link inline, so it takes two or three lines. */
 .disclaimer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
-  padding: 10px 12px;
+  padding: 8px 12px;
   border-radius: 10px;
   background: #1b3a63;
   border: 1px solid var(--line);
 }
 .disclaimer__text {
   margin: 0;
-  flex: 1 1 220px;
   font-size: 14px;
   color: var(--fg);
 }
+/* Inline link: vertical padding on an inline box grows its tap area to 44 px without
+   changing the line height of the paragraph. */
 .disclaimer__link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+  padding-block: 9px;
   color: var(--gold);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 /* Cards and notes */
@@ -344,15 +366,41 @@ button {
 }
 .trip-page__title {
   margin: 4px 0 0;
-  font-size: 22px;
+  font-size: var(--title-size);
+}
+/* The how-to hint is collapsed so the form is on the first screen. */
+.trip-hint {
+  padding: 0;
+}
+.trip-hint__summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+.trip-hint__summary::-webkit-details-marker {
+  display: none;
+}
+.trip-hint__summary::after {
+  content: '▾';
+  margin-inline-start: auto;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+.trip-hint[open] .trip-hint__summary::after {
+  transform: rotate(180deg);
 }
 .trip-hint__title {
-  margin: 0 0 4px;
-  font-size: 18px;
+  margin: 0;
+  font-size: 16px;
   color: var(--gold);
 }
 .trip-hint__body {
   margin: 0;
+  padding: 0 12px 12px;
   font-size: 15px;
 }
 .trip-form {
@@ -501,7 +549,7 @@ button {
 }
 .about__title {
   margin: 4px 0 0;
-  font-size: 22px;
+  font-size: var(--title-size);
 }
 .about__back {
   color: var(--gold);

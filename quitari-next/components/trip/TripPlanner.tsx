@@ -103,12 +103,12 @@ export function TripPlanner() {
       <h1 className="trip-page__title">{t('trip.title')}</h1>
       <Disclaimer />
 
-      <section className="card trip-hint" aria-labelledby="trip-hint-title">
-        <h2 id="trip-hint-title" className="trip-hint__title">
-          {t('trip.hint.title')}
-        </h2>
+      <details className="card trip-hint">
+        <summary className="trip-hint__summary">
+          <h2 className="trip-hint__title">{t('trip.hint.title')}</h2>
+        </summary>
         <p className="trip-hint__body">{t('trip.hint.body')}</p>
-      </section>
+      </details>
 
       <section className="trip-form" aria-label={t('trip.title')}>
         <StationPicker

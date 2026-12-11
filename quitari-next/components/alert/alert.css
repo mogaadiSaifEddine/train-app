@@ -4,19 +4,20 @@
   gap: 14px;
   max-width: 560px;
   margin: 0 auto;
-  padding: 16px;
+  /* The shell's <main> already pads the sides. */
+  padding: 4px 0 16px;
   position: relative;
 }
 .alert-title {
   margin: 0;
-  font-size: 22px;
+  font-size: var(--title-size);
   color: #f2c14e;
 }
 .alert-status {
   margin: 0;
-  font-size: 30px;
+  font-size: clamp(1.5rem, 1.1rem + 2vw, 1.875rem);
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
   color: #c9d3e0;
 }
 .alert-status--on {

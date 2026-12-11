@@ -8,10 +8,12 @@ export function Disclaimer() {
   const { t, dir } = useLang();
   return (
     <aside className="disclaimer" dir={dir}>
-      <p className="disclaimer__text">{t('shell.disclaimer.text')}</p>
-      <Link href="/about" className="disclaimer__link">
-        {t('shell.disclaimer.more')}
-      </Link>
+      <p className="disclaimer__text">
+        {t('shell.disclaimer.text')}{' '}
+        <Link href="/about" className="disclaimer__link">
+          {t('shell.disclaimer.more')}
+        </Link>
+      </p>
     </aside>
   );
 }

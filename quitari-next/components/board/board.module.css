@@ -1,0 +1,95 @@
+/* Station board styles. Gold on dark blue meets 4.5:1. Body text is at least 14 px. */
+.page {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  color: var(--gold, #f2c14e);
+}
+
+.modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mode {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #3a5577;
+  background: #102a4d;
+  color: var(--fg, #f4f1e8);
+  cursor: pointer;
+}
+
+.mode[aria-pressed='true'] {
+  border-color: var(--gold, #f2c14e);
+  color: var(--gold, #f2c14e);
+  font-weight: 700;
+}
+
+.note {
+  margin: 0;
+  color: var(--muted, #c9d3e0);
+  font-size: 16px;
+}
+
+.rows {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #102a4d;
+  border: 1px solid #22395c;
+}
+
+.time {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gold, #f2c14e);
+  font-variant-numeric: tabular-nums;
+}
+
+.main {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.number {
+  font-weight: 700;
+}
+
+.station {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status {
+  display: grid;
+  justify-items: end;
+  gap: 4px;
+}
+
+.small {
+  color: var(--muted, #c9d3e0);
+  font-size: 14px;
+}

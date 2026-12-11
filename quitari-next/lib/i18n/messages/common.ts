@@ -1,0 +1,98 @@
+// Shared strings used by the shell and by components in components/shared.
+// Keys are flat and prefixed by namespace. Owner: shell track (T2) adds app-wide keys.
+export const ar: Record<string, string> = {
+  'app.name': 'قِطَاري',
+  'shared.live': 'مباشر',
+  'shared.timetable': 'حسب الجدول',
+  'shared.toast.close': 'إغلاق',
+  'shared.toast.error': 'خطأ',
+  'shared.toast.info': 'معلومة',
+  'shared.stationPicker.search': 'ابحث عن مدينة أو محطة',
+  'shared.stationPicker.nearest': 'الأقرب إليّ',
+  'shared.stationPicker.locating': 'جاري تحديد موقعك…',
+  'shared.stationPicker.locationDenied': 'تعذّر تحديد موقعك. يمكنك البحث بالاسم.',
+  'shared.stationPicker.noResults': 'لا توجد نتائج',
+  'shared.stationPicker.clear': 'مسح البحث',
+  'shared.stationPicker.loadError': 'تعذّر تحميل قائمة المحطات.',
+  'shared.stationPicker.stations': 'المحطات',
+  'shared.attribution.label': 'المصادر:',
+  'harness.kindInfo': 'معلومة',
+  'harness.kindError': 'خطأ',
+  'harness.msgInfo': 'رسالة معلومات',
+  'harness.msgError': 'رسالة خطأ',
+
+  'shell.nav.label': 'التنقل الرئيسي',
+  'shell.nav.trip': 'الرحلة',
+  'shell.nav.map': 'الخريطة',
+  'shell.nav.alert': 'تنبيه العبور',
+  'shell.nav.board': 'اللوحة',
+  'shell.more': 'المزيد',
+  'shell.lang.group': 'اختيار اللغة',
+  'shell.lang.ar': 'AR',
+  'shell.lang.fr': 'FR',
+  'shell.lang.ariaAr': 'العربية',
+  'shell.lang.ariaFr': 'Français',
+  'shell.disclaimer.text': '⚠️ تطبيق معلوماتي فقط. الإشارات والتعليمات الرسمية لها الأولوية دائماً.',
+  'shell.disclaimer.more': 'اقرأ المزيد',
+
+  'about.title': 'عن التطبيق والمسؤولية',
+  'about.back': 'العودة إلى الرحلة',
+  'about.summary.heading': 'ملخص',
+  'about.summary':
+    'قِطَاري أداة معلومات ومساعدة على التخطيط فقط. المواقيت والمواقع المباشرة قد تكون غير دقيقة أو متأخرة. الإشارات والحواجز وتعليمات أعوان السكك الحديدية لها الأولوية دائماً. لا يتحمل التطبيق مسؤولية الأضرار الناتجة عن استعماله. احترم دائماً تعليمات السلامة في المحطات وعلى السكة.',
+  'about.legal.heading': 'النص القانوني الكامل (بالفرنسية)',
+};
+
+export const fr: Record<string, string> = {
+  'app.name': 'Quitari',
+  'shared.live': 'En direct',
+  'shared.timetable': 'Horaire théorique',
+  'shared.toast.close': 'Fermer',
+  'shared.toast.error': 'Erreur',
+  'shared.toast.info': 'Information',
+  'shared.stationPicker.search': 'Rechercher une ville ou une gare',
+  'shared.stationPicker.nearest': 'Les plus proches',
+  'shared.stationPicker.locating': 'Localisation en cours…',
+  'shared.stationPicker.locationDenied': 'Position indisponible. Recherchez par nom.',
+  'shared.stationPicker.noResults': 'Aucun résultat',
+  'shared.stationPicker.clear': 'Effacer la recherche',
+  'shared.stationPicker.loadError': 'Impossible de charger la liste des gares.',
+  'shared.stationPicker.stations': 'Gares',
+  'shared.attribution.label': 'Sources :',
+  'harness.kindInfo': 'info',
+  'harness.kindError': 'erreur',
+  'harness.msgInfo': 'Message d’information',
+  'harness.msgError': 'Message d’erreur',
+
+  'shell.nav.label': 'Navigation principale',
+  'shell.nav.trip': 'Trajet',
+  'shell.nav.map': 'Carte',
+  'shell.nav.alert': 'Alerte passage',
+  'shell.nav.board': 'Tableau',
+  'shell.more': 'Plus',
+  'shell.lang.group': 'Choix de la langue',
+  'shell.lang.ar': 'AR',
+  'shell.lang.fr': 'FR',
+  'shell.lang.ariaAr': 'العربية',
+  'shell.lang.ariaFr': 'Français',
+  'shell.disclaimer.text': "⚠️ Application d'information uniquement. Les signaux et consignes officiels prévalent.",
+  'shell.disclaimer.more': 'Lire la suite',
+
+  'about.title': 'À propos et mentions légales',
+  'about.back': 'Retour au trajet',
+  // The legal text stays in French in both languages, as the original notice did.
+  'about.legal.heading': 'AVIS JURIDIQUE ET LIMITATION DE RESPONSABILITÉ — SYSTÈME DE SÉCURITÉ FERROVIAIRE',
+  // Verbatim from the original legalNoticeOverlay. Source of truth: scripts/legal.json (scripts/extract-legal.py).
+  'about.legal.s1.title': "1. Nature informative et d'assistance",
+  'about.legal.s1.body':
+    "L'application قِطَاري (et l'ensemble des services associés) est un outil d'assistance, de veille et de signalement destiné à renforcer la sensibilisation et la sécurité aux abords des voies ferrées. Les alertes, estimations de distance, indications de position et horodatages sont fournis à titre indicatif sur la base de données algorithmiques et de sources disponibles.",
+  'about.legal.s2.title': "2. Absence de garantie d'infaillibilité et primauté des signaux officiels",
+  'about.legal.s2.body':
+    "En aucun cas, cette application ne se substitue aux systèmes de signalisation officiels, aux barrières de sécurité, aux équipements de contrôle des gestionnaires d'infrastructure (tels que la SNCFT) ni à la vigilance humaine obligatoire. L'éditeur ne peut garantir l'absence totale de défaillance technique, de latence de géolocalisation, d'interruption de réseau ou d'erreur d'estimation des vitesses et des trajectoires des trains.",
+  'about.legal.s3.title': '3. Limitation de responsabilité',
+  'about.legal.s3.body':
+    "L'utilisation de l’application se fait sous la seule et entière responsabilité de l'utilisateur. L’éditeur, les concepteurs et les contributeurs déclinent toute responsabilité, directe ou indirecte, en cas d'accident, de collision, de retard, de dommage corporel, matériel ou financier résultant de l'utilisation, de la non-utilisation, du dysfonctionnement ou de l'interprétation des données et des alertes émises par l'application.",
+  'about.legal.s4.title': '4. Respect des consignes de sécurité',
+  'about.legal.s4.body':
+    "L'utilisateur s'engage en tout temps à respecter les règles de sécurité en vigueur sur le réseau ferroviaire, à ne jamais s'engager sur les voies en cas de doute et à faire primer en toutes circonstances les instructions des autorités compétentes et du personnel ferroviaire.",
+};

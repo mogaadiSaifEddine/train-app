@@ -1,0 +1,38 @@
+// Strings for the station board (/board). Owner: board track (T4).
+export const ar: Record<string, string> = {
+  'board.title': 'لوحة المحطة',
+  'board.station': 'المحطة',
+  'board.mode.label': 'نوع الرحلات',
+  'board.departures': 'المغادرات',
+  'board.arrivals': 'الوصولات',
+  'board.pickStation': 'اختر محطة لعرض الرحلات القادمة.',
+  'board.loading': 'جاري تحميل الجدول الزمني…',
+  'board.loadError': 'تعذّر تحميل الجدول الزمني.',
+  'board.col.time': 'الوقت',
+  'board.col.train': 'القطار',
+  'board.to': 'إلى',
+  'board.from': 'من',
+  'board.delay': 'تأخير {n} د',
+  'board.onTime': 'في الوقت',
+  'board.uncertainDays': 'أيام التشغيل غير مؤكدة',
+  'board.empty.today': 'لا توجد رحلات أخرى اليوم من هذه المحطة.',
+};
+
+export const fr: Record<string, string> = {
+  'board.title': 'Tableau de la gare',
+  'board.station': 'Gare',
+  'board.mode.label': 'Type de trains',
+  'board.departures': 'Départs',
+  'board.arrivals': 'Arrivées',
+  'board.pickStation': 'Choisissez une gare pour voir les prochains trains.',
+  'board.loading': 'Chargement de l’horaire…',
+  'board.loadError': 'Impossible de charger l’horaire.',
+  'board.col.time': 'Heure',
+  'board.col.train': 'Train',
+  'board.to': 'vers',
+  'board.from': 'depuis',
+  'board.delay': 'retard {n} min',
+  'board.onTime': 'à l’heure',
+  'board.uncertainDays': 'jours de circulation incertains',
+  'board.empty.today': 'Plus aucun train aujourd’hui depuis cette gare.',
+};

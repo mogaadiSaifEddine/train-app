@@ -1,0 +1,255 @@
+/* Map screen. Imported by MapView.tsx. Overlay controls sit above the map canvas. */
+/* The page sits inside the shell's <main>, which adds 12 px padding on the top and sides.
+   The negative margins cancel those so the map is full width under the header, and the
+   height stops at the top of the bottom nav. */
+.map-page {
+  position: relative;
+  margin: -12px -12px 0;
+  height: calc(100dvh - var(--shell-header-h) - var(--shell-nav-h));
+  overflow: hidden;
+}
+.map-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #0b1f3a;
+}
+.map-loading {
+  display: grid;
+  place-items: center;
+  height: 100dvh;
+  font-size: 16px;
+}
+
+.map-search {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 12px;
+  inset-inline-end: 72px; /* leaves room for the zoom control at top right */
+  z-index: 1000;
+  display: grid;
+  gap: 6px;
+  max-width: 560px;
+}
+/* Zoom control: top right, 44x44 tap targets. */
+.leaflet-top.leaflet-right {
+  top: 12px;
+  inset-inline-end: 12px;
+}
+.leaflet-control-zoom a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  font-size: 22px;
+}
+.map-search__row {
+  display: flex;
+  gap: 6px;
+}
+.map-search__input {
+  flex: 1;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #3a5577;
+  background: #0f2644;
+  color: #f4f1e8;
+  font-size: 16px;
+}
+.map-search__clear,
+.map-layers__close {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid #3a5577;
+  background: #0f2644;
+  color: #f2c14e;
+  font-size: 18px;
+}
+.map-search__results {
+  max-height: 50vh;
+  overflow: auto;
+  background: #0f2644;
+  border: 1px solid #3a5577;
+  border-radius: 10px;
+  padding: 4px;
+}
+.map-search__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.map-search__result {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  text-align: start;
+  background: transparent;
+  border: 0;
+  color: #f4f1e8;
+  font-size: 16px;
+}
+.map-search__result:hover,
+.map-search__result:focus-visible {
+  background: #1b3a63;
+}
+.map-note {
+  margin: 0;
+  padding: 8px 10px;
+  color: #c9d3e0;
+  font-size: 14px;
+}
+.map-note--error {
+  color: #ffb4b4;
+}
+
+.map-buttons {
+  position: absolute;
+  top: 112px;
+  inset-inline-end: 12px;
+  z-index: 1000;
+  display: grid;
+  gap: 8px;
+}
+.map-fab {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #3a5577;
+  background: #13305a;
+  color: #f2c14e;
+  font-size: 15px;
+}
+.map-layers {
+  position: absolute;
+  top: 112px;
+  inset-inline-end: 72px;
+  z-index: 1001;
+  display: grid;
+  gap: 4px;
+  min-width: 220px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #0f2644;
+  border: 1px solid #3a5577;
+}
+.map-layers__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+}
+.map-layers__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 16px;
+}
+.map-layers__item input {
+  width: 22px;
+  height: 22px;
+}
+
+.map-status {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-start: 12px;
+  z-index: 1000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 24px);
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(11, 31, 58, 0.92);
+  font-size: 14px;
+  color: #c9d3e0;
+}
+
+.train-card {
+  position: absolute;
+  bottom: 12px;
+  inset-inline: 12px;
+  z-index: 1000;
+  display: grid;
+  gap: 6px;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 12px;
+  border-radius: 14px;
+  background: #0f2644;
+  border: 1px solid #3a5577;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.train-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.train-card__title {
+  margin: 0;
+  font-size: 18px;
+  color: #f2c14e;
+}
+.train-card__line {
+  margin: 0;
+  font-size: 16px;
+}
+
+.attribution {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  z-index: 999;
+  background: rgba(11, 31, 58, 0.85);
+}
+
+/* Leaflet markers. Train markers keep a 44x44 tap target. */
+.station-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #f2c14e;
+  border: 2px solid #0b1f3a;
+  box-shadow: 0 0 0 1px #f2c14e;
+}
+.train-marker-wrap {
+  background: transparent;
+  border: 0;
+}
+.train-marker {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #13305a;
+  border: 2px solid #f2c14e;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.train-marker__num {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 2px;
+  padding: 0 4px;
+  border-radius: 6px;
+  background: #0b1f3a;
+  color: #f2c14e;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Leaflet cluster count: at least 14 px. */
+.marker-cluster span {
+  font-size: 14px;
+}

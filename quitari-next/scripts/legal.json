@@ -1,0 +1,31 @@
+{
+  "source": "quitari.html#legalNoticeOverlay",
+  "title": "AVIS JURIDIQUE ET LIMITATION DE RESPONSABILITÉ — SYSTÈME DE SÉCURITÉ FERROVIAIRE",
+  "sections": [
+    {
+      "heading": "1. Nature informative et d'assistance",
+      "paragraphs": [
+        "L'application قِطَاري (et l'ensemble des services associés) est un outil d'assistance, de veille et de signalement destiné à renforcer la sensibilisation et la sécurité aux abords des voies ferrées. Les alertes, estimations de distance, indications de position et horodatages sont fournis à titre indicatif sur la base de données algorithmiques et de sources disponibles."
+      ]
+    },
+    {
+      "heading": "2. Absence de garantie d'infaillibilité et primauté des signaux officiels",
+      "paragraphs": [
+        "En aucun cas, cette application ne se substitue aux systèmes de signalisation officiels, aux barrières de sécurité, aux équipements de contrôle des gestionnaires d'infrastructure (tels que la SNCFT) ni à la vigilance humaine obligatoire. L'éditeur ne peut garantir l'absence totale de défaillance technique, de latence de géolocalisation, d'interruption de réseau ou d'erreur d'estimation des vitesses et des trajectoires des trains."
+      ]
+    },
+    {
+      "heading": "3. Limitation de responsabilité",
+      "paragraphs": [
+        "L'utilisation de l’application se fait sous la seule et entière responsabilité de l'utilisateur. L’éditeur, les concepteurs et les contributeurs déclinent toute responsabilité, directe ou indirecte, en cas d'accident, de collision, de retard, de dommage corporel, matériel ou financier résultant de l'utilisation, de la non-utilisation, du dysfonctionnement ou de l'interprétation des données et des alertes émises par l'application."
+      ]
+    },
+    {
+      "heading": "4. Respect des consignes de sécurité",
+      "paragraphs": [
+        "L'utilisateur s'engage en tout temps à respecter les règles de sécurité en vigueur sur le réseau ferroviaire, à ne jamais s'engager sur les voies en cas de doute et à faire primer en toutes circonstances les instructions des autorités compétentes et du personnel ferroviaire."
+      ]
+    }
+  ],
+  "headingCount": 4
+}

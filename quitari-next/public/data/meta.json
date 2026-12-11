@@ -1,0 +1,833 @@
+{
+ "source": {
+  "html": "quitari.html",
+  "bytes": 24078360,
+  "byteOffsets": {
+   "SNCFT_OFFICIAL_TRACKS": 15462569,
+   "STATIONS": 15562929,
+   "TRAINS_DATA": 15571530,
+   "RAIL_LINES": 19849344
+  },
+  "literalEntries": {
+   "SNCFT_OFFICIAL_TRACKS": 26,
+   "STATIONS": 170,
+   "TRAINS_DATA_literal": 41,
+   "TRAINS_DATA_generated": 346,
+   "RAIL_LINES": 26
+  },
+  "generatorStats": {
+   "push_not_literal_skipped": 3,
+   "push_literal": 153,
+   "gobaa_rows": 37,
+   "genLine_trains": 156,
+   "genLine_calls": 3
+  }
+ },
+ "counts": {
+  "stations": 170,
+  "stationsSharingCoordinates": 10,
+  "stationsApprox": 131,
+  "trains": 387,
+  "trainsByFamily": {
+   "L5": 14,
+   "L6": 7,
+   "LTA": 8,
+   "Bizerte": 4,
+   "Banlieue Nabeul": 8,
+   "Ligne D/E": 193,
+   "Erriadh": 119,
+   "Metro du Sahel": 34
+  },
+  "trainsByDays": {
+   "daily": 373,
+   "except_sun_holidays": 4,
+   "unknown": 7,
+   "sun": 2,
+   "weekdays": 1
+  },
+  "railLines": 26,
+  "railPoints": 3874
+ },
+ "discrepancy": "FEEDBACK says 149 stations and about 387 trains. The source has 170 STATIONS keys, including spelling aliases (SNCFT Live names) that reuse coordinates of an existing station (10 keys share coordinates with another key), so the distinct coordinate count is 160. The source yields 387 trains: 41 in the TRAINS_DATA literal plus 346 produced by the inline generator (w-tD, w-tE, w-tR, w-tS).",
+ "duplicateRailCodes": {
+  "decision": "Codes 22, 3 and 8 each appear twice. Compared with SNCFT_OFFICIAL_TRACKS, the pairs are separate branches, not copies: L 22 and L 3 join end to start, and the two L 8 entries start at different points. Each entry keeps its own id (code-1, code-2).",
+  "lines": [
+   {
+    "code": "22",
+    "id": "22-1",
+    "decision": "separate-branch",
+    "startPoint": [
+     35.82306,
+     10.64159
+    ],
+    "endPoint": [
+     35.75731,
+     10.8046
+    ],
+    "points": 48,
+    "sncftOfficialId": "sncft_22_0"
+   },
+   {
+    "code": "22",
+    "id": "22-2",
+    "decision": "separate-branch",
+    "startPoint": [
+     35.75731,
+     10.8046
+    ],
+    "endPoint": [
+     35.50083,
+     11.06441
+    ],
+    "points": 102,
+    "sncftOfficialId": "sncft_22_1"
+   },
+   {
+    "code": "3",
+    "id": "3-1",
+    "decision": "separate-branch",
+    "startPoint": [
+     37.03811,
+     9.68442
+    ],
+    "endPoint": [
+     37.03937,
+     9.65649
+    ],
+    "points": 10,
+    "sncftOfficialId": "sncft_3_0"
+   },
+   {
+    "code": "3",
+    "id": "3-2",
+    "decision": "separate-branch",
+    "startPoint": [
+     37.03937,
+     9.65649
+    ],
+    "endPoint": [
+     36.78255,
+     9.27931
+    ],
+    "points": 150,
+    "sncftOfficialId": "sncft_3_1"
+   },
+   {
+    "code": "8",
+    "id": "8-1",
+    "decision": "separate-branch",
+    "startPoint": [
+     36.16673,
+     8.70368
+    ],
+    "endPoint": [
+     36.07777,
+     8.96402
+    ],
+    "points": 76,
+    "sncftOfficialId": "sncft_8_0"
+   },
+   {
+    "code": "8",
+    "id": "8-2",
+    "decision": "separate-branch",
+    "startPoint": [
+     36.77273,
+     10.20823
+    ],
+    "endPoint": [
+     36.07759,
+     8.96346
+    ],
+    "points": 229,
+    "sncftOfficialId": "sncft_8_1"
+   }
+  ]
+ },
+ "approximate": {
+  "stations": [
+   "Foundouk Jedid",
+   "Khanguet",
+   "Turki",
+   "Belli",
+   "Omar Khayem",
+   "M'Razga",
+   "Mannouba",
+   "Megrine Ryadh",
+   "Megrine",
+   "Sidi Rezig",
+   "Lycée Rades",
+   "Rades",
+   "Rades Meliane",
+   "Ez-Zahra",
+   "Lycée Ezzahra",
+   "Bou Kornine",
+   "Arret du Stade",
+   "Tahar Sfar",
+   "Hammam Chatt",
+   "Sousse Med.V",
+   "Sousse Sud",
+   "Sousse Z.Ind",
+   "Sahline Ville",
+   "Sahline Sabkha",
+   "Les Hôtels",
+   "L'Aéroport Monastir",
+   "Monastir Z.Ind",
+   "Frina",
+   "Khniss-Bembla",
+   "K.Med Bennane",
+   "Bouhjar",
+   "Lamta",
+   "Sayada",
+   "Ksar Hellal Z.Ind",
+   "Ksar Hellal",
+   "Moknine Gribâa",
+   "Moknine",
+   "Moknine Z.Ind",
+   "Teboulba Z.Ind",
+   "Teboulba",
+   "Baghdadi",
+   "Sidi Messoud",
+   "Ezzahra",
+   "Mahdia Ezzahra",
+   "Borj El Arif",
+   "Selja",
+   "Tabeddit 1er arrêt",
+   "Tabeddit 2ème arrêt",
+   "Moulares",
+   "Redeyef",
+   "Magroun",
+   "El Ayoun",
+   "Jebel Jelloud",
+   "Bir Kassaa",
+   "Naassen",
+   "Khelidia",
+   "Oudna",
+   "Cheylus",
+   "Bir M'Cherga",
+   "Depienne",
+   "Pont du Fahs",
+   "Bou Arada",
+   "El Aroussa",
+   "Sidi Ayed",
+   "Gaafour",
+   "El Akhouat",
+   "El Krib",
+   "Sidi Bou Rouis",
+   "Trika",
+   "Le Sers",
+   "Les Salines",
+   "Les Zouarines",
+   "Dahmani",
+   "Le Kef",
+   "Ain Mesria",
+   "Fej et Tameur",
+   "Gouraïa",
+   "Oued Sarrath",
+   "Kalaâ Khasba",
+   "Manouba",
+   "Jedeida",
+   "Tebourba",
+   "Borj Toum",
+   "Mejez El Bab",
+   "Oued Zarga",
+   "Sidi M'Himech",
+   "Beja",
+   "Mastouta",
+   "Sidi S'mail",
+   "Bousalem",
+   "Ben Bechir",
+   "Jendouba",
+   "Oued Meliz",
+   "Ghardimaou Arrivée",
+   "Ghardimaou Départ",
+   "Souk Ahras Arrivée",
+   "Souk Ahras Départ",
+   "Annaba",
+   "Sidi Othman",
+   "Chaouat",
+   "Ain Ghelal",
+   "Mateur",
+   "Tinja",
+   "La Pecherie",
+   "Bizerte",
+   "Sayda Manoubia",
+   "Mellassine",
+   "Erraoudha",
+   "Le Bardo",
+   "Elbortal",
+   "Les Orangers",
+   "Gobaa",
+   "Gobaa Ville",
+   "Ennajah",
+   "Etayarane",
+   "Ezzouhour 2",
+   "Elhrayria",
+   "Bougatfa",
+   "BOU SALEM",
+   "BEN BACHIR",
+   "NASSEN",
+   "MANNOUBA",
+   "Erriadh",
+   "Bir El Bey",
+   "Bir Aniba",
+   "Sousse Bab Jedid",
+   "Bekalta",
+   "Bou Arkoub",
+   "Mezzouna",
+   "Sousse Médina",
+   "Mnihla"
+  ],
+  "flagged": [
+   {
+    "name": "Foundouk Jedid",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Khanguet",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Turki",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Belli",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Omar Khayem",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "M'Razga",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mannouba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Megrine Ryadh",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Megrine",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi Rezig",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Lycée Rades",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Rades",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Rades Meliane",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ez-Zahra",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Lycée Ezzahra",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bou Kornine",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Arret du Stade",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Tahar Sfar",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Hammam Chatt",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sousse Med.V",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sousse Sud",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sousse Z.Ind",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sahline Ville",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sahline Sabkha",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Les Hôtels",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "L'Aéroport Monastir",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Monastir Z.Ind",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Frina",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Khniss-Bembla",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "K.Med Bennane",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bouhjar",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Lamta",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sayada",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ksar Hellal Z.Ind",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ksar Hellal",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Moknine Gribâa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Moknine",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Moknine Z.Ind",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Teboulba Z.Ind",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Teboulba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Baghdadi",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi Messoud",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ezzahra",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mahdia Ezzahra",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Borj El Arif",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Selja",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Tabeddit 1er arrêt",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Tabeddit 2ème arrêt",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Moulares",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Redeyef",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Magroun",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "El Ayoun",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Jebel Jelloud",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bir Kassaa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Naassen",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Khelidia",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Oudna",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Cheylus",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bir M'Cherga",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Depienne",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Pont du Fahs",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bou Arada",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "El Aroussa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi Ayed",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Gaafour",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "El Akhouat",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "El Krib",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi Bou Rouis",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Trika",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Le Sers",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Les Salines",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Les Zouarines",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Dahmani",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Le Kef",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ain Mesria",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Fej et Tameur",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Gouraïa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Oued Sarrath",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Kalaâ Khasba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Manouba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Jedeida",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Tebourba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Borj Toum",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mejez El Bab",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Oued Zarga",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi M'Himech",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Beja",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mastouta",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi S'mail",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bousalem",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ben Bechir",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Jendouba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Oued Meliz",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ghardimaou Arrivée",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ghardimaou Départ",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Souk Ahras Arrivée",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Souk Ahras Départ",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Annaba",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sidi Othman",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Chaouat",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ain Ghelal",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mateur",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Tinja",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "La Pecherie",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bizerte",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Sayda Manoubia",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Mellassine",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Erraoudha",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Le Bardo",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Elbortal",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Les Orangers",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Gobaa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Gobaa Ville",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ennajah",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Etayarane",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Ezzouhour 2",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Elhrayria",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Bougatfa",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "BOU SALEM",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "BEN BACHIR",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "NASSEN",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "MANNOUBA",
+    "reason": "approximate-section"
+   },
+   {
+    "name": "Erriadh",
+    "reason": "google-places"
+   },
+   {
+    "name": "Bir El Bey",
+    "reason": "google-places"
+   },
+   {
+    "name": "Bir Aniba",
+    "reason": "google-places"
+   },
+   {
+    "name": "Sousse Bab Jedid",
+    "reason": "google-places"
+   },
+   {
+    "name": "Bekalta",
+    "reason": "google-places"
+   },
+   {
+    "name": "Bou Arkoub",
+    "reason": "google-places"
+   },
+   {
+    "name": "Mezzouna",
+    "reason": "google-places"
+   },
+   {
+    "name": "Sousse Médina",
+    "reason": "google-places"
+   },
+   {
+    "name": "Mnihla",
+    "reason": "google-places"
+   }
+  ],
+  "rule": "Station approx is set by comments in the STATIONS literal: sections described as interpolated, approximate, or 'à corriger' set it; 'exactes' or 'fournies par l'utilisateur' clears it; 'Google Places' sets approx and marks reason google-places. Keys that share coordinates with an earlier key inherit that key's flag.",
+  "railLines": [],
+  "railLinesNote": "RAIL_LINES has no approximation comments. The approximate sections (L D/E, L6, Métlaoui, Bizerte) are about station coordinates. L D/E has no polyline in RAIL_LINES."
+ },
+ "unknownStops": {
+  "count": 0,
+  "stations": {},
+  "note": "Stop names that are not STATIONS keys. They are kept in timetable.json as written."
+ },
+ "days": {
+  "rule": "daily when the name has no parentheses; except_sun_holidays for 'sauf dim.'; sun for 'dim. et fêtes'; weekdays for 'lun. au ven.'; otherwise unknown. dayNote keeps the parenthesised code."
+ },
+ "sizes": {
+  "stations.json": {
+   "raw": 22487,
+   "gzip": 3390
+  },
+  "timetable.json": {
+   "raw": 400513,
+   "gzip": 26520
+  },
+  "rail-lines.json": {
+   "raw": 160649,
+   "gzip": 24981
+  }
+ }
+}

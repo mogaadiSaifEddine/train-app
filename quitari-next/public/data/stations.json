@@ -4,1241 +4,1551 @@
    "name": "Tozeur",
    "city": "Tozeur",
    "variant": "",
-   "lat": 33.92464,
-   "lon": 8.13391,
-   "approx": false
+   "lat": 33.9264,
+   "lon": 8.13579,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 262
   },
   {
    "name": "Elouediane",
    "city": "Elouediane",
    "variant": "",
-   "lat": 34.15236,
-   "lon": 8.2901,
-   "approx": false
+   "lat": 34.15237,
+   "lon": 8.29015,
+   "approx": false,
+   "pos": "track",
+   "movedM": 5
   },
   {
    "name": "Metlaoui",
    "city": "Metlaoui",
    "variant": "",
-   "lat": 34.33204,
-   "lon": 8.39963,
-   "approx": false
+   "lat": 34.3155,
+   "lon": 8.4164,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 2399
   },
   {
    "name": "Gafsa",
    "city": "Gafsa",
    "variant": "",
-   "lat": 34.39404,
-   "lon": 8.80123,
-   "approx": false
+   "lat": 34.39468,
+   "lon": 8.80391,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 256
   },
   {
    "name": "Sened",
    "city": "Sened",
    "variant": "",
-   "lat": 34.46497,
-   "lon": 9.03756,
-   "approx": false
+   "lat": 34.53794,
+   "lon": 9.25409,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 21437
   },
   {
    "name": "Maknassy",
    "city": "Maknassy",
    "variant": "",
-   "lat": 34.60095,
-   "lon": 9.59087,
-   "approx": false
+   "lat": 34.60637,
+   "lon": 9.60558,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1475
   },
   {
    "name": "Gabes",
    "city": "Gabes",
    "variant": "",
-   "lat": 33.8842,
-   "lon": 10.09937,
-   "approx": false
+   "lat": 33.88422,
+   "lon": 10.09917,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 19
   },
   {
    "name": "Ghraiba",
    "city": "Ghraiba",
    "variant": "",
-   "lat": 34.49823,
-   "lon": 10.20517,
-   "approx": false
+   "lat": 34.49966,
+   "lon": 10.21377,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 804
   },
   {
    "name": "Maharès",
    "city": "Maharès",
    "variant": "",
-   "lat": 34.52727,
-   "lon": 10.50192,
-   "approx": false
+   "lat": 34.52625,
+   "lon": 10.49878,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 309
   },
   {
    "name": "Skhira",
    "city": "Skhira",
    "variant": "",
-   "lat": 34.30156,
-   "lon": 10.06956,
-   "approx": false
+   "lat": 34.30037,
+   "lon": 10.06895,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 144
   },
   {
    "name": "Ghannouch",
    "city": "Ghannouch",
    "variant": "",
-   "lat": 33.93508,
-   "lon": 10.06558,
-   "approx": false
+   "lat": 33.92143,
+   "lon": 10.07697,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1846
   },
   {
    "name": "Zannouch",
    "city": "Zannouch",
    "variant": "",
-   "lat": 34.44377,
-   "lon": 8.92933,
-   "approx": false
+   "lat": 34.46842,
+   "lon": 9.05243,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 11615
   },
   {
    "name": "El Ksar",
    "city": "El Ksar",
    "variant": "",
-   "lat": 34.38557,
-   "lon": 8.78835,
-   "approx": false
+   "lat": 34.38558,
+   "lon": 8.78833,
+   "approx": false,
+   "pos": "track",
+   "movedM": 2
   },
   {
    "name": "Dégache",
    "city": "Dégache",
    "variant": "",
-   "lat": 33.98283,
-   "lon": 8.2081,
-   "approx": false
+   "lat": 33.98677,
+   "lon": 8.21343,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 658
   },
   {
    "name": "Sfax Arrivée",
    "city": "Sfax",
    "variant": "Arrivée",
-   "lat": 34.73996,
-   "lon": 10.76388,
-   "approx": false
+   "lat": 34.73514,
+   "lon": 10.76715,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 614
   },
   {
    "name": "Sfax Départ",
    "city": "Sfax",
    "variant": "Départ",
-   "lat": 34.73996,
-   "lon": 10.76388,
-   "approx": false
+   "lat": 34.73514,
+   "lon": 10.76715,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 614
   },
   {
    "name": "Sakiet Ezzit",
    "city": "Sakiet Ezzit",
    "variant": "",
-   "lat": 34.78892,
-   "lon": 10.76036,
-   "approx": false
+   "lat": 34.80118,
+   "lon": 10.76128,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1366
   },
   {
    "name": "La Hencha",
    "city": "La Hencha",
    "variant": "",
    "lat": 34.838,
-   "lon": 10.76552,
-   "approx": false
+   "lon": 10.76553,
+   "approx": false,
+   "pos": "track",
+   "movedM": 1
   },
   {
    "name": "El Jem",
    "city": "El Jem",
    "variant": "",
-   "lat": 35.29722,
-   "lon": 10.71333,
-   "approx": false
+   "lat": 35.29259,
+   "lon": 10.70955,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 619
   },
   {
    "name": "Kerker",
    "city": "Kerker",
    "variant": "",
-   "lat": 35.41534,
-   "lon": 10.71288,
-   "approx": false
+   "lat": 35.46841,
+   "lon": 10.6596,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 7624
   },
   {
    "name": "Mahdia",
    "city": "Mahdia",
    "variant": "",
-   "lat": 35.50083,
-   "lon": 11.06441,
-   "approx": false
+   "lat": 35.50072,
+   "lon": 11.06421,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 22
   },
   {
    "name": "Monastir",
    "city": "Monastir",
    "variant": "",
-   "lat": 35.75796,
-   "lon": 10.8095,
-   "approx": false
+   "lat": 35.77087,
+   "lon": 10.8261,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 2075
   },
   {
    "name": "Messadine",
    "city": "Messadine",
    "variant": "",
-   "lat": 35.73478,
-   "lon": 10.60512,
-   "approx": false
+   "lat": 35.75486,
+   "lon": 10.59098,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 2572
   },
   {
    "name": "Sousse Arrivée",
    "city": "Sousse",
    "variant": "Arrivée",
-   "lat": 35.82853,
-   "lon": 10.60592,
-   "approx": false
+   "lat": 35.83054,
+   "lon": 10.63815,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 2914
   },
   {
    "name": "Sousse Départ",
    "city": "Sousse",
    "variant": "Départ",
-   "lat": 35.82853,
-   "lon": 10.60592,
-   "approx": false
+   "lat": 35.83054,
+   "lon": 10.63815,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 2914
   },
   {
    "name": "Kalaâ Seghira",
    "city": "Kalaâ Seghira",
    "variant": "",
-   "lat": 35.83153,
-   "lon": 10.56637,
-   "approx": false
+   "lat": 35.82194,
+   "lon": 10.57145,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1161
   },
   {
    "name": "Kalaâ Kebira",
    "city": "Kalaâ Kebira",
    "variant": "",
-   "lat": 35.8723,
-   "lon": 10.54935,
-   "approx": false
+   "lat": 35.86804,
+   "lon": 10.55305,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 579
   },
   {
    "name": "Enfidha",
    "city": "Enfidha",
    "variant": "",
-   "lat": 36.1381,
-   "lon": 10.3809,
-   "approx": false
+   "lat": 36.13074,
+   "lon": 10.38366,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 855
   },
   {
    "name": "Bouficha",
    "city": "Bouficha",
    "variant": "",
-   "lat": 36.25869,
-   "lon": 10.4334,
-   "approx": false
+   "lat": 36.30268,
+   "lon": 10.45104,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 5141
   },
   {
    "name": "Bir Bou Regba",
    "city": "Bir Bou Regba",
    "variant": "",
-   "lat": 36.40551,
-   "lon": 10.53877,
-   "approx": false
+   "lat": 36.43064,
+   "lon": 10.57386,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 4203
   },
   {
    "name": "Bouargoub",
    "city": "Bouargoub",
    "variant": "",
-   "lat": 36.51622,
-   "lon": 10.56179,
-   "approx": false
+   "lat": 36.53121,
+   "lon": 10.55142,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1907
   },
   {
    "name": "Grombalia",
    "city": "Grombalia",
    "variant": "",
-   "lat": 36.59875,
-   "lon": 10.49593,
-   "approx": false
+   "lat": 36.59608,
+   "lon": 10.49791,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 346
   },
   {
    "name": "Borj Cedria",
    "city": "Borj Cedria",
    "variant": "",
-   "lat": 36.71481,
-   "lon": 10.36601,
-   "approx": false
+   "lat": 36.70361,
+   "lon": 10.39758,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 3077
   },
   {
    "name": "Hammam Lif",
    "city": "Hammam Lif",
    "variant": "",
-   "lat": 36.7304,
-   "lon": 10.33206,
-   "approx": false
+   "lat": 36.72937,
+   "lon": 10.33454,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 249
   },
   {
    "name": "Tunis",
    "city": "Tunis",
    "variant": "",
-   "lat": 36.7924,
-   "lon": 10.18101,
-   "approx": false
+   "lat": 36.79491,
+   "lon": 10.18065,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 281
   },
   {
    "name": "Nabeul",
    "city": "Nabeul",
    "variant": "",
-   "lat": 36.45103,
-   "lon": 10.7351,
-   "approx": false
+   "lat": 36.45088,
+   "lon": 10.73501,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 19
   },
   {
    "name": "Hammamet",
    "city": "Hammamet",
    "variant": "",
-   "lat": 36.40599,
-   "lon": 10.61609,
-   "approx": false
+   "lat": 36.40743,
+   "lon": 10.61279,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 336
   },
   {
    "name": "Foundouk Jedid",
    "city": "Foundouk Jedid",
    "variant": "",
-   "lat": 36.685,
-   "lon": 10.412,
-   "approx": true
+   "lat": 36.66894,
+   "lon": 10.44669,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3572
   },
   {
    "name": "Khanguet",
    "city": "Khanguet",
    "variant": "",
-   "lat": 36.641,
-   "lon": 10.458,
-   "approx": true
+   "lat": 36.62517,
+   "lon": 10.46113,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1782
   },
   {
    "name": "Turki",
    "city": "Turki",
    "variant": "",
-   "lat": 36.569,
-   "lon": 10.522,
-   "approx": true
+   "lat": 36.57555,
+   "lon": 10.51351,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1051
   },
   {
    "name": "Belli",
    "city": "Belli",
    "variant": "",
-   "lat": 36.541,
-   "lon": 10.545,
-   "approx": true
+   "lat": 36.56063,
+   "lon": 10.52498,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2822
   },
   {
    "name": "Omar Khayem",
    "city": "Omar Khayem",
    "variant": "",
-   "lat": 36.419,
-   "lon": 10.653,
-   "approx": true
+   "lat": 36.42325,
+   "lon": 10.66745,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1377
   },
   {
    "name": "M'Razga",
    "city": "M'Razga",
    "variant": "",
-   "lat": 36.434,
-   "lon": 10.689,
-   "approx": true
+   "lat": 36.43101,
+   "lon": 10.69043,
+   "approx": true,
+   "pos": "track",
+   "movedM": 356
   },
   {
    "name": "Mannouba",
    "city": "Mannouba",
    "variant": "",
-   "lat": 36.8101,
-   "lon": 10.0935,
-   "approx": true
+   "lat": 36.81696,
+   "lon": 10.09516,
+   "approx": true,
+   "pos": "track",
+   "movedM": 777
   },
   {
    "name": "Megrine Ryadh",
    "city": "Megrine Ryadh",
    "variant": "",
-   "lat": 36.7802,
-   "lon": 10.1829,
-   "approx": true
+   "lat": 36.77035,
+   "lon": 10.22315,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3748
   },
   {
    "name": "Megrine",
    "city": "Megrine",
    "variant": "",
-   "lat": 36.7748,
-   "lon": 10.1996,
-   "approx": true
+   "lat": 36.7685,
+   "lon": 10.23359,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3107
   },
   {
    "name": "Sidi Rezig",
    "city": "Sidi Rezig",
    "variant": "",
-   "lat": 36.7693,
-   "lon": 10.2163,
-   "approx": true
+   "lat": 36.76734,
+   "lon": 10.24455,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2526
   },
   {
    "name": "Lycée Rades",
    "city": "Lycée Rades",
    "variant": "",
-   "lat": 36.7639,
-   "lon": 10.2331,
-   "approx": true
+   "lat": 36.76686,
+   "lon": 10.2576,
+   "approx": true,
+   "pos": "timetable",
+   "movedM": 2207
   },
   {
    "name": "Rades",
    "city": "Rades",
    "variant": "",
-   "lat": 36.7581,
-   "lon": 10.2492,
-   "approx": true
+   "lat": 36.76862,
+   "lon": 10.27048,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2227
   },
   {
    "name": "Rades Meliane",
    "city": "Rades Meliane",
    "variant": "",
-   "lat": 36.7527,
-   "lon": 10.2659,
-   "approx": true
+   "lat": 36.76312,
+   "lon": 10.28416,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1997
   },
   {
    "name": "Ez-Zahra",
    "city": "Ez-Zahra",
    "variant": "",
-   "lat": 36.7472,
-   "lon": 10.2825,
-   "approx": true
+   "lat": 36.74685,
+   "lon": 10.30701,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2184
   },
   {
    "name": "Lycée Ezzahra",
    "city": "Lycée Ezzahra",
    "variant": "",
-   "lat": 36.7415,
-   "lon": 10.2989,
-   "approx": true
+   "lat": 36.73914,
+   "lon": 10.31791,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1714
   },
   {
    "name": "Bou Kornine",
    "city": "Bou Kornine",
    "variant": "",
-   "lat": 36.7359,
-   "lon": 10.3155,
-   "approx": true
+   "lat": 36.73485,
+   "lon": 10.32387,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 755
   },
   {
    "name": "Arret du Stade",
    "city": "Arret du Stade",
    "variant": "",
-   "lat": 36.7254,
-   "lon": 10.3437,
-   "approx": true
+   "lat": 36.72354,
+   "lon": 10.34829,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 458
   },
   {
    "name": "Tahar Sfar",
    "city": "Tahar Sfar",
    "variant": "",
-   "lat": 36.7203,
-   "lon": 10.3554,
-   "approx": true
+   "lat": 36.71764,
+   "lon": 10.3596,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 477
   },
   {
    "name": "Hammam Chatt",
    "city": "Hammam Chatt",
    "variant": "",
-   "lat": 36.7153,
-   "lon": 10.3671,
-   "approx": true
+   "lat": 36.71367,
+   "lon": 10.36937,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 272
   },
   {
    "name": "Sousse Med.V",
    "city": "Sousse",
    "variant": "Med.V",
-   "lat": 35.8211,
-   "lon": 10.6342,
-   "approx": true
+   "lat": 35.81629,
+   "lon": 10.64333,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 982
   },
   {
    "name": "Sousse Sud",
    "city": "Sousse",
    "variant": "Sud",
-   "lat": 35.8075,
-   "lon": 10.645,
-   "approx": true
+   "lat": 35.80021,
+   "lon": 10.64995,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 925
   },
   {
    "name": "Sousse Z.Ind",
    "city": "Sousse",
    "variant": "Z.Ind",
-   "lat": 35.794,
-   "lon": 10.658,
-   "approx": true
+   "lat": 35.78209,
+   "lon": 10.6686,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1633
   },
   {
    "name": "Sahline Ville",
    "city": "Sahline Ville",
    "variant": "",
-   "lat": 35.782,
-   "lon": 10.672,
-   "approx": true
+   "lat": 35.75914,
+   "lon": 10.70312,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3787
   },
   {
    "name": "Sahline Sabkha",
    "city": "Sahline Sabkha",
    "variant": "",
-   "lat": 35.771,
-   "lon": 10.685,
-   "approx": true
+   "lat": 35.75748,
+   "lon": 10.71717,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3269
   },
   {
    "name": "Les Hôtels",
    "city": "Les Hôtels",
    "variant": "",
-   "lat": 35.76,
-   "lon": 10.699,
-   "approx": true
+   "lat": 35.76011,
+   "lon": 10.74487,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 4139
   },
   {
    "name": "L'Aéroport Monastir",
    "city": "L'Aéroport Monastir",
    "variant": "",
-   "lat": 35.758,
-   "lon": 10.755,
-   "approx": true
+   "lat": 35.76262,
+   "lon": 10.75455,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 515
   },
   {
    "name": "La Faculté",
    "city": "La Faculté",
    "variant": "",
-   "lat": 35.772,
-   "lon": 10.825,
-   "approx": false
+   "lat": 35.76077,
+   "lon": 10.80926,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 1891
   },
   {
    "name": "Monastir Z.Ind",
    "city": "Monastir",
    "variant": "Z.Ind",
-   "lat": 35.715,
-   "lon": 10.792,
-   "approx": true
+   "lat": 35.73971,
+   "lon": 10.82029,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3751
   },
   {
    "name": "Frina",
    "city": "Frina",
    "variant": "",
-   "lat": 35.702,
-   "lon": 10.805,
-   "approx": true
+   "lat": 35.73063,
+   "lon": 10.81266,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3258
   },
   {
    "name": "Khniss-Bembla",
    "city": "Khniss-Bembla",
    "variant": "",
-   "lat": 35.688,
-   "lon": 10.818,
-   "approx": true
+   "lat": 35.70893,
+   "lon": 10.81251,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2380
   },
   {
    "name": "K.Med Bennane",
    "city": "K.Med Bennane",
    "variant": "",
-   "lat": 35.675,
-   "lon": 10.832,
-   "approx": true
+   "lat": 35.67999,
+   "lon": 10.84272,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1116
   },
   {
    "name": "Bouhjar",
    "city": "Bouhjar",
    "variant": "",
-   "lat": 35.662,
-   "lon": 10.846,
-   "approx": true
+   "lat": 35.67225,
+   "lon": 10.86784,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2279
   },
   {
    "name": "Lamta",
    "city": "Lamta",
    "variant": "",
-   "lat": 35.651,
-   "lon": 10.86,
-   "approx": true
+   "lat": 35.67021,
+   "lon": 10.88252,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2950
   },
   {
    "name": "Sayada",
    "city": "Sayada",
    "variant": "",
-   "lat": 35.639,
-   "lon": 10.875,
-   "approx": true
+   "lat": 35.66604,
+   "lon": 10.88825,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3236
   },
   {
    "name": "Ksar Hellal Z.Ind",
    "city": "Ksar Hellal",
    "variant": "Z.Ind",
-   "lat": 35.628,
-   "lon": 10.89,
-   "approx": true
+   "lat": 35.65174,
+   "lon": 10.89865,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2753
   },
   {
    "name": "Ksar Hellal",
    "city": "Ksar Hellal",
    "variant": "",
-   "lat": 35.618,
-   "lon": 10.904,
-   "approx": true
+   "lat": 35.64491,
+   "lon": 10.90101,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3004
   },
   {
    "name": "Moknine Gribâa",
    "city": "Moknine Gribâa",
    "variant": "",
-   "lat": 35.608,
-   "lon": 10.919,
-   "approx": true
+   "lat": 35.63791,
+   "lon": 10.90699,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3499
   },
   {
    "name": "Moknine",
    "city": "Moknine",
    "variant": "",
-   "lat": 35.598,
-   "lon": 10.933,
-   "approx": true
+   "lat": 35.63123,
+   "lon": 10.91571,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 4012
   },
   {
    "name": "Moknine Z.Ind",
    "city": "Moknine",
    "variant": "Z.Ind",
-   "lat": 35.588,
-   "lon": 10.948,
-   "approx": true
+   "lat": 35.63084,
+   "lon": 10.93151,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 4991
   },
   {
    "name": "Teboulba Z.Ind",
    "city": "Teboulba",
    "variant": "Z.Ind",
-   "lat": 35.578,
-   "lon": 10.962,
-   "approx": true
+   "lat": 35.63368,
+   "lon": 10.94349,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 6413
   },
   {
    "name": "Teboulba",
    "city": "Teboulba",
    "variant": "",
-   "lat": 35.568,
-   "lon": 10.977,
-   "approx": true
+   "lat": 35.63783,
+   "lon": 10.96122,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 7895
   },
   {
    "name": "Baghdadi",
    "city": "Baghdadi",
    "variant": "",
-   "lat": 35.552,
-   "lon": 10.995,
-   "approx": true
+   "lat": 35.56954,
+   "lon": 11.01842,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2880
   },
   {
    "name": "Sidi Messoud",
    "city": "Sidi Messoud",
    "variant": "",
-   "lat": 35.541,
-   "lon": 11.01,
-   "approx": true
+   "lat": 35.52112,
+   "lon": 11.02736,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2712
   },
   {
    "name": "Ezzahra",
    "city": "Ezzahra",
    "variant": "",
-   "lat": 35.53,
-   "lon": 11.025,
-   "approx": true
+   "lat": 35.50002,
+   "lon": 11.04825,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3942
   },
   {
    "name": "Mahdia Ezzahra",
    "city": "Mahdia Ezzahra",
    "variant": "",
-   "lat": 35.519,
-   "lon": 11.04,
-   "approx": true
+   "lat": 35.49931,
+   "lon": 11.03635,
+   "approx": true,
+   "pos": "timetable",
+   "movedM": 2214
   },
   {
    "name": "Borj El Arif",
    "city": "Borj El Arif",
    "variant": "",
-   "lat": 35.508,
-   "lon": 11.055,
-   "approx": true
+   "lat": 35.50616,
+   "lon": 11.03037,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2239
   },
   {
    "name": "Selja",
    "city": "Selja",
    "variant": "",
-   "lat": 34.25,
-   "lon": 8.36,
-   "approx": true
+   "lat": 34.38513,
+   "lon": 8.34006,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 15137
   },
   {
    "name": "Tabeddit 1er arrêt",
    "city": "Tabeddit",
    "variant": "1er arrêt",
-   "lat": 34.205,
-   "lon": 8.325,
-   "approx": true
+   "lat": 34.20483,
+   "lon": 8.32536,
+   "approx": true,
+   "pos": "track",
+   "movedM": 38
   },
   {
    "name": "Tabeddit 2ème arrêt",
    "city": "Tabeddit",
    "variant": "2ème arrêt",
-   "lat": 34.182,
-   "lon": 8.31,
-   "approx": true
+   "lat": 34.18217,
+   "lon": 8.30963,
+   "approx": true,
+   "pos": "track",
+   "movedM": 39
   },
   {
    "name": "Moulares",
    "city": "Moulares",
    "variant": "",
-   "lat": 34.485,
-   "lon": 8.278,
-   "approx": true
+   "lat": 34.48576,
+   "lon": 8.27654,
+   "approx": true,
+   "pos": "track",
+   "movedM": 158
   },
   {
    "name": "Redeyef",
    "city": "Redeyef",
    "variant": "",
-   "lat": 34.3833,
-   "lon": 8.1667,
-   "approx": true
+   "lat": 34.3882,
+   "lon": 8.15292,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1377
   },
   {
    "name": "Magroun",
    "city": "Magroun",
    "variant": "",
-   "lat": 34.35,
-   "lon": 8.2167,
-   "approx": true
+   "lat": 34.33306,
+   "lon": 8.3949,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 16469
   },
   {
    "name": "El Ayoun",
    "city": "El Ayoun",
    "variant": "",
-   "lat": 34.15,
-   "lon": 8.6833,
-   "approx": true
+   "lat": 34.23662,
+   "lon": 8.64866,
+   "approx": true,
+   "pos": "track",
+   "movedM": 10145
   },
   {
    "name": "Jebel Jelloud",
    "city": "Jebel Jelloud",
    "variant": "",
-   "lat": 36.785,
-   "lon": 10.168,
-   "approx": true
+   "lat": 36.77257,
+   "lon": 10.20962,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3956
   },
   {
    "name": "Bir Kassaa",
    "city": "Bir Kassaa",
    "variant": "",
-   "lat": 36.745,
-   "lon": 10.22,
-   "approx": true
+   "lat": 36.74055,
+   "lon": 10.22872,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 921
   },
   {
    "name": "Naassen",
    "city": "Naassen",
    "variant": "",
-   "lat": 36.7265,
-   "lon": 10.1832,
-   "approx": true
+   "lat": 36.70311,
+   "lon": 10.23267,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 5119
   },
   {
    "name": "Khelidia",
    "city": "Khelidia",
    "variant": "",
-   "lat": 36.68,
-   "lon": 10.12,
-   "approx": true
+   "lat": 36.64629,
+   "lon": 10.19457,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 7635
   },
   {
    "name": "Oudna",
    "city": "Oudna",
    "variant": "",
-   "lat": 36.552,
-   "lon": 10.0489,
-   "approx": true
+   "lat": 36.62536,
+   "lon": 10.15102,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 12234
   },
   {
    "name": "Cheylus",
    "city": "Cheylus",
    "variant": "",
-   "lat": 36.735,
-   "lon": 9.696,
-   "approx": true
+   "lat": 36.55534,
+   "lon": 10.05994,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 38123
   },
   {
    "name": "Bir M'Cherga",
    "city": "Bir M'Cherga",
    "variant": "",
-   "lat": 36.696,
-   "lon": 9.647,
-   "approx": true
+   "lat": 36.50632,
+   "lon": 10.02184,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 39554
   },
   {
    "name": "Depienne",
    "city": "Depienne",
    "variant": "",
-   "lat": 36.5683,
-   "lon": 9.9247,
-   "approx": true
+   "lat": 36.45721,
+   "lon": 10.0235,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 15184
   },
   {
    "name": "Pont du Fahs",
    "city": "Pont du Fahs",
    "variant": "",
-   "lat": 36.66,
-   "lon": 9.6,
-   "approx": true
+   "lat": 36.37647,
+   "lon": 9.90222,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 41513
   },
   {
    "name": "Bou Arada",
    "city": "Bou Arada",
    "variant": "",
-   "lat": 36.375,
-   "lon": 9.508,
-   "approx": true
+   "lat": 36.35701,
+   "lon": 9.62601,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 10754
   },
   {
    "name": "El Aroussa",
    "city": "El Aroussa",
    "variant": "",
-   "lat": 36.383,
-   "lon": 9.436,
-   "approx": true
+   "lat": 36.38112,
+   "lon": 9.45449,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1668
   },
   {
    "name": "Sidi Ayed",
    "city": "Sidi Ayed",
    "variant": "",
-   "lat": 36.34,
-   "lon": 9.347,
-   "approx": true
+   "lat": 36.35124,
+   "lon": 9.39088,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 4124
   },
   {
    "name": "Gaafour",
    "city": "Gaafour",
    "variant": "",
-   "lat": 36.333,
-   "lon": 9.333,
-   "approx": true
+   "lat": 36.32237,
+   "lon": 9.32639,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1322
   },
   {
    "name": "El Akhouat",
    "city": "El Akhouat",
    "variant": "",
-   "lat": 36.256,
-   "lon": 9.19,
-   "approx": true
+   "lat": 36.25604,
+   "lon": 9.18999,
+   "approx": true,
+   "pos": "track",
+   "movedM": 5
   },
   {
    "name": "El Krib",
    "city": "El Krib",
    "variant": "",
-   "lat": 36.25,
-   "lon": 9.176,
-   "approx": true
+   "lat": 36.25419,
+   "lon": 9.18613,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1021
   },
   {
    "name": "Sidi Bou Rouis",
    "city": "Sidi Bou Rouis",
    "variant": "",
-   "lat": 36.153,
-   "lon": 8.891,
-   "approx": true
+   "lat": 36.17548,
+   "lon": 9.12524,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 21176
   },
   {
    "name": "Trika",
    "city": "Trika",
    "variant": "",
-   "lat": 36.16,
-   "lon": 8.87,
-   "approx": true
+   "lat": 36.11999,
+   "lon": 9.10709,
+   "approx": true,
+   "pos": "timetable",
+   "movedM": 21750
   },
   {
    "name": "Le Sers",
    "city": "Le Sers",
    "variant": "",
-   "lat": 36.154,
-   "lon": 8.811,
-   "approx": true
+   "lat": 36.07597,
+   "lon": 9.02323,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 20946
   },
   {
    "name": "Les Salines",
    "city": "Les Salines",
    "variant": "",
-   "lat": 36.15,
-   "lon": 8.744,
-   "approx": true
+   "lat": 36.07841,
+   "lon": 8.96583,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 21458
   },
   {
    "name": "Les Zouarines",
    "city": "Les Zouarines",
    "variant": "",
-   "lat": 36.1833,
-   "lon": 8.7667,
-   "approx": true
+   "lat": 36.02302,
+   "lon": 8.90286,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 21617
   },
   {
    "name": "Dahmani",
    "city": "Dahmani",
    "variant": "",
-   "lat": 36.2167,
-   "lon": 8.8167,
-   "approx": true
+   "lat": 35.94514,
+   "lon": 8.82877,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 30216
   },
   {
    "name": "Le Kef",
    "city": "Le Kef",
    "variant": "",
-   "lat": 36.1666,
-   "lon": 8.704,
-   "approx": true
+   "lat": 36.16675,
+   "lon": 8.70368,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 33
   },
   {
    "name": "Ain Mesria",
    "city": "Ain Mesria",
    "variant": "",
-   "lat": 35.86,
-   "lon": 8.54,
-   "approx": true
+   "lat": 35.91217,
+   "lon": 8.73937,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 18874
   },
   {
    "name": "Fej et Tameur",
    "city": "Fej et Tameur",
    "variant": "",
-   "lat": 35.79,
-   "lon": 8.49,
-   "approx": true
+   "lat": 35.87829,
+   "lon": 8.70831,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 21993
   },
   {
    "name": "Gouraïa",
    "city": "Gouraïa",
    "variant": "",
-   "lat": 35.81,
-   "lon": 8.52,
-   "approx": true
+   "lat": 35.81882,
+   "lon": 8.66491,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 13103
   },
   {
    "name": "Oued Sarrath",
    "city": "Oued Sarrath",
    "variant": "",
-   "lat": 35.75,
-   "lon": 8.5833,
-   "approx": true
+   "lat": 35.75387,
+   "lon": 8.61814,
+   "approx": true,
+   "pos": "track",
+   "movedM": 3173
   },
   {
    "name": "Kalaâ Khasba",
    "city": "Kalaâ Khasba",
    "variant": "",
-   "lat": 35.5333,
-   "lon": 8.4333,
-   "approx": true
+   "lat": 35.66031,
+   "lon": 8.59103,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 20071
   },
   {
    "name": "Manouba",
    "city": "Manouba",
    "variant": "",
-   "lat": 36.8101,
-   "lon": 10.0935,
-   "approx": true
+   "lat": 36.81696,
+   "lon": 10.09516,
+   "approx": true,
+   "pos": "track",
+   "movedM": 777
   },
   {
    "name": "Jedeida",
    "city": "Jedeida",
    "variant": "",
-   "lat": 36.84454,
-   "lon": 9.91939,
-   "approx": true
+   "lat": 36.85091,
+   "lon": 9.93321,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1419
   },
   {
    "name": "Tebourba",
    "city": "Tebourba",
    "variant": "",
-   "lat": 36.82814,
-   "lon": 9.8487,
-   "approx": true
+   "lat": 36.82915,
+   "lon": 9.84436,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 402
   },
   {
    "name": "Borj Toum",
    "city": "Borj Toum",
    "variant": "",
-   "lat": 36.66221,
-   "lon": 9.55942,
-   "approx": true
+   "lat": 36.75622,
+   "lon": 9.71988,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 17716
   },
   {
    "name": "Mejez El Bab",
    "city": "Mejez El Bab",
    "variant": "",
-   "lat": 36.6481,
-   "lon": 9.6094,
-   "approx": true
+   "lat": 36.66572,
+   "lon": 9.60653,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1976
   },
   {
    "name": "Oued Zarga",
    "city": "Oued Zarga",
    "variant": "",
-   "lat": 36.7042,
-   "lon": 9.40741,
-   "approx": true
+   "lat": 36.67325,
+   "lon": 9.42665,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3845
   },
   {
    "name": "Sidi M'Himech",
    "city": "Sidi M'Himech",
    "variant": "",
-   "lat": 36.7566,
-   "lon": 9.35261,
-   "approx": true
+   "lat": 36.78239,
+   "lon": 9.27965,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 7103
   },
   {
    "name": "Beja",
    "city": "Beja",
    "variant": "",
-   "lat": 36.72894,
-   "lon": 9.18573,
-   "approx": true
+   "lat": 36.72491,
+   "lon": 9.19009,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 593
   },
   {
    "name": "Mastouta",
    "city": "Mastouta",
    "variant": "",
-   "lat": 36.60801,
-   "lon": 9.05764,
-   "approx": true
+   "lat": 36.63566,
+   "lon": 9.194,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 12552
   },
   {
    "name": "Sidi S'mail",
    "city": "Sidi S'mail",
    "variant": "",
-   "lat": 36.60748,
-   "lon": 8.94834,
-   "approx": true
+   "lat": 36.59563,
+   "lon": 9.11291,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 14750
   },
   {
    "name": "Bousalem",
    "city": "Bousalem",
    "variant": "",
-   "lat": 36.61116,
-   "lon": 8.96674,
-   "approx": true
+   "lat": 36.61128,
+   "lon": 8.97219,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 487
   },
   {
    "name": "Ben Bechir",
    "city": "Ben Bechir",
    "variant": "",
-   "lat": 36.612,
-   "lon": 8.783,
-   "approx": true
+   "lat": 36.56756,
+   "lon": 8.85594,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 8175
   },
   {
    "name": "Jendouba",
    "city": "Jendouba",
    "variant": "",
-   "lat": 36.50242,
-   "lon": 8.778,
-   "approx": true
+   "lat": 36.50105,
+   "lon": 8.77716,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 170
   },
   {
    "name": "Oued Meliz",
    "city": "Oued Meliz",
    "variant": "",
-   "lat": 36.45437,
-   "lon": 8.6515,
-   "approx": true
+   "lat": 36.46951,
+   "lon": 8.55016,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 9218
   },
   {
    "name": "Ghardimaou Arrivée",
    "city": "Ghardimaou",
    "variant": "Arrivée",
-   "lat": 36.44796,
-   "lon": 8.43758,
-   "approx": true
+   "lat": 36.44776,
+   "lon": 8.43721,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 40
   },
   {
    "name": "Ghardimaou Départ",
    "city": "Ghardimaou",
    "variant": "Départ",
-   "lat": 36.44796,
-   "lon": 8.43758,
-   "approx": true
+   "lat": 36.44776,
+   "lon": 8.43721,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 40
   },
   {
    "name": "Souk Ahras Arrivée",
    "city": "Souk Ahras",
    "variant": "Arrivée",
-   "lat": 36.41359,
+   "lat": 36.4136,
    "lon": 8.40712,
-   "approx": true
+   "approx": true,
+   "pos": "track",
+   "movedM": 1
   },
   {
    "name": "Souk Ahras Départ",
    "city": "Souk Ahras",
    "variant": "Départ",
-   "lat": 36.41359,
+   "lat": 36.4136,
    "lon": 8.40712,
-   "approx": true
+   "approx": true,
+   "pos": "track",
+   "movedM": 1
   },
   {
    "name": "Annaba",
    "city": "Annaba",
    "variant": "",
-   "lat": 36.44112,
-   "lon": 8.42772,
-   "approx": true
+   "lat": 36.4411,
+   "lon": 8.42776,
+   "approx": true,
+   "pos": "track",
+   "movedM": 4
   },
   {
    "name": "Sidi Othman",
    "city": "Sidi Othman",
    "variant": "",
-   "lat": 36.84751,
-   "lon": 9.94945,
-   "approx": true
+   "lat": 36.96021,
+   "lon": 9.9246,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 12725
   },
   {
    "name": "Chaouat",
    "city": "Chaouat",
    "variant": "",
-   "lat": 36.8562,
-   "lon": 9.93107,
-   "approx": true
+   "lat": 36.88959,
+   "lon": 9.94434,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3896
   },
   {
    "name": "Ain Ghelal",
    "city": "Ain Ghelal",
    "variant": "",
-   "lat": 37.00886,
-   "lon": 9.74651,
-   "approx": true
+   "lat": 37.02339,
+   "lon": 9.83334,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 7877
   },
   {
    "name": "Mateur",
    "city": "Mateur",
    "variant": "",
-   "lat": 37.03611,
-   "lon": 9.66429,
-   "approx": true
+   "lat": 37.0381,
+   "lon": 9.68439,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 1798
   },
   {
    "name": "Tinja",
    "city": "Tinja",
    "variant": "",
-   "lat": 37.12889,
-   "lon": 9.74349,
-   "approx": true
+   "lat": 37.15971,
+   "lon": 9.75726,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 3638
   },
   {
    "name": "La Pecherie",
    "city": "La Pecherie",
    "variant": "",
-   "lat": 37.25071,
-   "lon": 9.83077,
-   "approx": true
+   "lat": 37.25437,
+   "lon": 9.83992,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 906
   },
   {
    "name": "Bizerte",
    "city": "Bizerte",
    "variant": "",
-   "lat": 37.26644,
-   "lon": 9.8639,
-   "approx": true
+   "lat": 37.2661,
+   "lon": 9.86401,
+   "approx": true,
+   "pos": "track",
+   "movedM": 39
   },
   {
    "name": "Sayda Manoubia",
    "city": "Sayda Manoubia",
    "variant": "",
-   "lat": 36.7932,
-   "lon": 10.1602,
-   "approx": true
+   "lat": 36.78703,
+   "lon": 10.16538,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 827
   },
   {
    "name": "Mellassine",
    "city": "Mellassine",
    "variant": "",
-   "lat": 36.798,
-   "lon": 10.153,
-   "approx": true
+   "lat": 36.79799,
+   "lon": 10.15299,
+   "approx": true,
+   "pos": "track",
+   "movedM": 1
   },
   {
    "name": "Erraoudha",
    "city": "Erraoudha",
    "variant": "",
-   "lat": 36.808,
-   "lon": 10.132,
-   "approx": true
+   "lat": 36.80081,
+   "lon": 10.14894,
+   "approx": true,
+   "pos": "timetable",
+   "movedM": 1707
   },
   {
    "name": "Le Bardo",
    "city": "Le Bardo",
    "variant": "",
-   "lat": 36.806,
-   "lon": 10.138,
-   "approx": true
+   "lat": 36.80728,
+   "lon": 10.13525,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 283
   },
   {
    "name": "Elbortal",
    "city": "Elbortal",
    "variant": "",
-   "lat": 36.812,
-   "lon": 10.115,
-   "approx": true
+   "lat": 36.81211,
+   "lon": 10.11505,
+   "approx": true,
+   "pos": "track",
+   "movedM": 13
   },
   {
    "name": "Les Orangers",
    "city": "Les Orangers",
    "variant": "",
-   "lat": 36.819,
-   "lon": 10.08,
-   "approx": true
+   "lat": 36.81921,
+   "lon": 10.08005,
+   "approx": true,
+   "pos": "track",
+   "movedM": 24
   },
   {
    "name": "Gobaa",
    "city": "Gobaa",
    "variant": "",
-   "lat": 36.825,
-   "lon": 10.04,
-   "approx": true
+   "lat": 36.82509,
+   "lon": 10.04002,
+   "approx": true,
+   "pos": "track",
+   "movedM": 10
   },
   {
    "name": "Gobaa Ville",
    "city": "Gobaa Ville",
    "variant": "",
-   "lat": 36.831,
-   "lon": 10.022,
-   "approx": true
+   "lat": 36.83095,
+   "lon": 10.02197,
+   "approx": true,
+   "pos": "track",
+   "movedM": 6
   },
   {
    "name": "Ennajah",
    "city": "Ennajah",
    "variant": "",
-   "lat": 36.7938,
-   "lon": 10.1597,
-   "approx": true
+   "lat": 36.79322,
+   "lon": 10.15474,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 446
   },
   {
    "name": "Etayarane",
    "city": "Etayarane",
    "variant": "",
-   "lat": 36.8059,
-   "lon": 10.1398,
-   "approx": true
+   "lat": 36.79192,
+   "lon": 10.13808,
+   "approx": true,
+   "pos": "timetable",
+   "movedM": 1562
   },
   {
    "name": "Ezzouhour 2",
    "city": "Ezzouhour 2",
    "variant": "",
-   "lat": 36.8111,
-   "lon": 10.1182,
-   "approx": true
+   "lat": 36.7877,
+   "lon": 10.12772,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 2737
   },
   {
    "name": "Elhrayria",
    "city": "Elhrayria",
    "variant": "",
-   "lat": 36.8174,
-   "lon": 10.0918,
-   "approx": true
+   "lat": 36.81748,
+   "lon": 10.09182,
+   "approx": true,
+   "pos": "track",
+   "movedM": 9
   },
   {
    "name": "Bougatfa",
@@ -1246,119 +1556,149 @@
    "variant": "",
    "lat": 36.8219,
    "lon": 10.0617,
-   "approx": true
+   "approx": true,
+   "pos": "track",
+   "movedM": 0
   },
   {
    "name": "BOU SALEM",
    "city": "BOU SALEM",
    "variant": "",
-   "lat": 36.61116,
-   "lon": 8.96674,
-   "approx": true
+   "lat": 36.61128,
+   "lon": 8.97219,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 487
   },
   {
    "name": "BEN BACHIR",
    "city": "BEN BACHIR",
    "variant": "",
-   "lat": 36.612,
-   "lon": 8.783,
-   "approx": true
+   "lat": 36.56756,
+   "lon": 8.85594,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 8175
   },
   {
    "name": "NASSEN",
    "city": "NASSEN",
    "variant": "",
-   "lat": 36.7265,
-   "lon": 10.1832,
-   "approx": true
+   "lat": 36.70311,
+   "lon": 10.23267,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 5119
   },
   {
    "name": "ENFIDA",
    "city": "ENFIDA",
    "variant": "",
-   "lat": 36.1381,
-   "lon": 10.3809,
-   "approx": false
+   "lat": 36.13074,
+   "lon": 10.38366,
+   "approx": false,
+   "pos": "osm",
+   "movedM": 855
   },
   {
    "name": "MANNOUBA",
    "city": "MANNOUBA",
    "variant": "",
-   "lat": 36.8101,
-   "lon": 10.0935,
-   "approx": true
+   "lat": 36.81696,
+   "lon": 10.09516,
+   "approx": true,
+   "pos": "track",
+   "movedM": 777
   },
   {
    "name": "Erriadh",
    "city": "Erriadh",
    "variant": "",
-   "lat": 36.6994516,
-   "lon": 10.415136,
-   "approx": true
+   "lat": 36.69956,
+   "lon": 10.41481,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 31
   },
   {
    "name": "Bir El Bey",
    "city": "Bir El Bey",
    "variant": "",
-   "lat": 36.7102676,
-   "lon": 10.3787702,
-   "approx": true
+   "lat": 36.71037,
+   "lon": 10.37851,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 26
   },
   {
    "name": "Bir Aniba",
    "city": "Bir Aniba",
    "variant": "",
-   "lat": 36.7954484,
-   "lon": 10.1574953,
-   "approx": true
+   "lat": 36.79545,
+   "lon": 10.1575,
+   "approx": true,
+   "pos": "track",
+   "movedM": 0
   },
   {
    "name": "Sousse Bab Jedid",
    "city": "Sousse",
    "variant": "Bab Jedid",
-   "lat": 35.823063,
-   "lon": 10.6415928,
-   "approx": true
+   "lat": 35.82292,
+   "lon": 10.64147,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 19
   },
   {
    "name": "Bekalta",
    "city": "Bekalta",
    "variant": "",
-   "lat": 35.615241,
-   "lon": 10.9893645,
-   "approx": true
+   "lat": 35.61504,
+   "lon": 10.98953,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 27
   },
   {
    "name": "Bou Arkoub",
    "city": "Bou Arkoub",
    "variant": "",
-   "lat": 36.5311356,
-   "lon": 10.5515796,
-   "approx": true
+   "lat": 36.53121,
+   "lon": 10.55142,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 16
   },
   {
    "name": "Mezzouna",
    "city": "Mezzouna",
    "variant": "",
-   "lat": 34.5774,
-   "lon": 9.8432,
-   "approx": true
+   "lat": 34.57412,
+   "lon": 9.84226,
+   "approx": true,
+   "pos": "osm",
+   "movedM": 375
   },
   {
    "name": "Sousse Médina",
    "city": "Sousse",
    "variant": "Médina",
-   "lat": 35.8313,
-   "lon": 10.6318,
-   "approx": true
+   "lat": 35.83329,
+   "lon": 10.63329,
+   "approx": true,
+   "pos": "track",
+   "movedM": 259
   },
   {
    "name": "Mnihla",
    "city": "Mnihla",
    "variant": "",
-   "lat": 36.8956,
-   "lon": 10.1367,
-   "approx": true
+   "lat": 36.81581,
+   "lon": 10.10303,
+   "approx": true,
+   "pos": "track",
+   "movedM": 9364
   }
  ],
  "meta": {

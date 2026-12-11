@@ -10,10 +10,9 @@ import MarkerClusterGroup from 'react-leaflet-cluster';
 import {
   displayName,
   groupStations,
-  loadRailLines,
+  loadRailNetwork,
   loadStations,
   loadTimetable,
-  type RailLine,
   type Station,
   type StationGroup,
   type Train,
@@ -25,6 +24,7 @@ import { Attribution, type AttributionSource } from '@/components/shared/Attribu
 import { LiveBadge } from '@/components/shared/LiveBadge';
 import { useToast } from '@/components/shared/Toast';
 import { useLang } from '@/lib/i18n/context';
+import { RailRouter, type LatLon, type RailNetwork } from '@/lib/rail';
 import { activeTrains, type ActiveTrain } from './activeTrains';
 
 // Tile servers. Only browsers call them. Tests stub them with page.route.
@@ -84,7 +84,7 @@ function MapScreen() {
 
   const [stations, setStations] = useState<Station[]>([]);
   const [trains, setTrains] = useState<Train[]>([]);
-  const [rails, setRails] = useState<RailLine[]>([]);
+  const [rail, setRail] = useState<RailNetwork | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const [now, setNow] = useState<Date>(() => new Date());
@@ -99,7 +99,7 @@ function MapScreen() {
   const [results, setResults] = useState<GeoResult[]>([]);
   const [searchState, setSearchState] = useState<SearchState>('idle');
 
-  // Schedule data and rail lines load when /map opens, never on other pages.
+  // Schedule data and the rail network load when /map opens, never on other pages.
   useEffect(() => {
     let cancelled = false;
     Promise.all([loadStations(), loadTimetable()])
@@ -112,9 +112,9 @@ function MapScreen() {
       .catch(() => {
         if (!cancelled) setLoadError(true);
       });
-    loadRailLines()
-      .then((lines) => {
-        if (!cancelled) setRails(lines);
+    loadRailNetwork()
+      .then((net) => {
+        if (!cancelled) setRail(net);
       })
       .catch(() => undefined);
     return () => {
@@ -158,9 +158,14 @@ function MapScreen() {
     return m;
   }, [stations]);
 
+  // Router for moving trains along the track; built once when the network arrives.
+  const router = useMemo(() => (rail ? new RailRouter(rail) : null), [rail]);
+  // Main-line tracks only, as one multi-polyline.
+  const railPaths = useMemo<LatLon[][]>(() => (rail ? rail.ways.map((w) => w.map((i) => rail.nodes[i])) : []), [rail]);
+
   const active: ActiveTrain[] = useMemo(
-    () => activeTrains(trains, live.trains, live.fresh, now, stationCoords),
-    [trains, live.trains, live.fresh, now, stationCoords],
+    () => activeTrains(trains, live.trains, live.fresh, now, stationCoords, router),
+    [trains, live.trains, live.fresh, now, stationCoords, router],
   );
   const selected = active.find((a) => a.train.id === selectedId) ?? null;
 
@@ -189,7 +194,8 @@ function MapScreen() {
   }
 
   const cityName = (g: StationGroup) => displayName(g.city, lang);
-  const sourceList: AttributionSource[] = layers.satellite ? ['esri'] : ['osm'];
+  // The track lines are OpenStreetMap data, so OSM is credited on the satellite layer too.
+  const sourceList: AttributionSource[] = layers.satellite ? ['esri', 'osm'] : ['osm'];
   const liveBadgeState = selected && isTrainLiveConfirmed(selected.train, live.trains, live.fresh) ? 'live' : 'timetable';
 
   return (
@@ -205,10 +211,9 @@ function MapScreen() {
         <MapBridge onReady={onMapReady} />
         <TileLayer key={layers.satellite ? 'esri' : 'osm'} url={layers.satellite ? ESRI_TILE_URL : OSM_TILE_URL} maxZoom={19} />
 
-        {layers.rails &&
-          rails.map((line) => (
-            <Polyline key={line.id} positions={line.pts} pathOptions={{ color: '#f2c14e', weight: 2, opacity: 0.6 }} />
-          ))}
+        {layers.rails && railPaths.length > 0 && (
+          <Polyline positions={railPaths} pathOptions={{ color: '#f2c14e', weight: 3, opacity: 0.8 }} interactive={false} />
+        )}
 
         {layers.stations && (
           <MarkerClusterGroup chunkedLoading>

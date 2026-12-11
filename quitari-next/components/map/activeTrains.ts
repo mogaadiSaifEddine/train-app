@@ -4,6 +4,7 @@
 import type { Stop, Train } from '@/lib/data';
 import { getLiveDelayForTrain, stopTimeline, trainPositionNow, tunisMinuteOfDay, type LiveRecord } from '@/lib/live';
 import { runsOnWeekday, tunisWeekday } from '@/lib/alert';
+import type { RailRouter } from '@/lib/rail';
 
 export type ActiveTrain = {
   train: Train;
@@ -20,6 +21,7 @@ const DAY_OFFSETS = [-1440, 0, 1440];
 /**
  * Trains whose scheduled span (plus live delay) contains the current Tunis time and that
  * have coordinates for the estimated position. A train that has not started or has finished is left out.
+ * With a rail router, positions follow the track between stops.
  */
 export function activeTrains(
   trains: Train[],
@@ -27,6 +29,7 @@ export function activeTrains(
   fresh: boolean,
   now: Date,
   stationCoords: Map<string, [number, number]>,
+  rail?: RailRouter | null,
 ): ActiveTrain[] {
   const weekday = tunisWeekday(now);
   const nowMin = tunisMinuteOfDay(now);
@@ -48,7 +51,7 @@ export function activeTrains(
     const t = clock - delayMin;
     if (t < first || t > last) continue;
 
-    const position = trainPositionNow(train, delayMin, now, stationCoords);
+    const position = trainPositionNow(train, delayMin, now, stationCoords, rail);
     if (!position) continue;
 
     let fromIdx = 0;

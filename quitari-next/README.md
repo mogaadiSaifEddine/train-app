@@ -32,10 +32,18 @@ python -I scripts/extract-data.py <path-to-quitari.html> public/data
 | --- | --- | --- | --- |
 | `public/data/stations.json` | 170 station keys, city and variant split | 22.5 KB | 3.5 KB |
 | `public/data/timetable.json` | 387 trains with stops | 400.5 KB | 28.8 KB |
-| `public/data/rail-lines.json` | 26 polylines, 3,874 points | 160.6 KB | 26.3 KB |
+| `public/data/rail-lines.json` | 26 polylines from the original, no longer used by the map | 160.6 KB | 26.3 KB |
+| `public/data/rail-network.json` | OSM track: 11,946 points, 1,108 main-line and 2,026 service ways (built by `npm run build:rail`) | 318 KB | 113 KB |
 | `public/data/meta.json` | counts, decisions, flags, byte offsets | 16 KB | 3.3 KB |
 
-Total gzipped data is about 62 KB, far under the 1 MB target. Sizes were measured with `gzip -c file | wc -c`.
+Total gzipped data is about 150 KB (the rail network loads on /map only), far under the 1 MB target. Sizes were measured with `gzip -c file | wc -c`.
+
+### Track and station positions
+
+The original rail lines were too coarse to put trains on (half the segments are over 300 m long, some are 16 km straight chords) and many station coordinates were kilometres off. `npm run build:rail` (`scripts/build-rail.ts`) replaces both with OpenStreetMap data, see `scripts/osm/README.md`:
+
+- The map draws the OSM main-line track. Trains move along the shortest track route between their two stops (`lib/rail`), so they are always on the railway.
+- Every station is on the track. 138 take the position of the OSM station with the same name; 27 keep their old position moved onto the track, checked against the route between their timetable neighbours; 5 are placed on that route by scheduled time. `pos` in stations.json says which. Run it again after `extract-data.py`.
 
 Excluded on purpose: the Supabase and goatcounter snippets, the APK and video blobs, the unified HTML copy, the iOS install helper, and the audio patch.
 

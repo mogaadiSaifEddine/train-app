@@ -7,6 +7,7 @@ import type { Train, Stop } from '@/lib/data';
 import { normalizeText, trainNumberMatches } from '@/lib/data';
 import type { RailLine } from '@/lib/data';
 import { haversineM } from '@/lib/geo';
+import { pointAlong, type RailRouter } from '@/lib/rail';
 
 export { haversineM };
 
@@ -125,20 +126,24 @@ export function getLiveDelayForTrain(
 /**
  * Estimated [lat, lon] of the train now. The clock is shifted back by the delay, then the
  * position is interpolated between consecutive timed stops that have coordinates.
- * Before the first or after the last stop, the endpoint is returned.
+ * With a rail router the train moves along the track route between the two stops (the
+ * same fraction of the route's length as of the time between them), so it is always on
+ * the railway. Without one, or when the stops are not connected by track, it moves on the
+ * straight line. Before the first or after the last stop, the endpoint is returned.
  */
 export function trainPositionNow(
   train: Train,
   delayMin: number,
   now: Date,
   stationCoords: Map<string, [number, number]>,
+  rail?: RailRouter | null,
 ): [number, number] | null {
   const timeline = stopTimeline(train.stops);
-  const points: { t: number; c: [number, number] }[] = [];
+  const points: { t: number; c: [number, number]; name: string }[] = [];
   train.stops.forEach((stop, i) => {
     const t = timeline[i];
     const c = stationCoords.get(stop.station);
-    if (t !== null && c) points.push({ t, c });
+    if (t !== null && c) points.push({ t, c, name: stop.station });
   });
   if (points.length === 0) return null;
 
@@ -152,6 +157,8 @@ export function trainPositionNow(
     const b = points[k + 1];
     if (t >= a.t && t <= b.t) {
       const frac = b.t === a.t ? 0 : (t - a.t) / (b.t - a.t);
+      const route = rail ? rail.routeBetween(a.c, b.c, `${a.name}|${b.name}`) : null;
+      if (route) return pointAlong(route, frac);
       return [a.c[0] + (b.c[0] - a.c[0]) * frac, a.c[1] + (b.c[1] - a.c[1]) * frac];
     }
   }

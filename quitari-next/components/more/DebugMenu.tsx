@@ -8,7 +8,7 @@ import { useToast } from '@/components/shared/Toast';
 import styles from './more.module.css';
 
 const LOCAL_CACHE_PREFIX = 'qitari_';
-const DATA_FILES = ['/data/stations.json', '/data/timetable.json', '/data/rail-lines.json'] as const;
+const DATA_FILES = ['/data/stations.json', '/data/timetable.json', '/data/rail-network.json'] as const;
 
 /** Reads the Content-Length of a data file with HEAD. Null when the server does not send one. */
 async function fileBytes(url: string): Promise<number | null> {

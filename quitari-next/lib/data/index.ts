@@ -1,18 +1,34 @@
 // Data layer: loads the JSON produced by scripts/extract-data.py and provides
 // pure helpers for stations, train numbers and day calendars.
 
-export type Station = { name: string; city: string; variant: string; lat: number; lon: number; approx: boolean };
+/**
+ * `pos` says where the position comes from (scripts/build-rail.ts): 'osm' (the OSM station
+ * with that name), 'track' (old point moved onto the track) or 'timetable' (placed on the
+ * track between its neighbours by scheduled time). Every station is on the track.
+ */
+export type Station = {
+  name: string;
+  city: string;
+  variant: string;
+  lat: number;
+  lon: number;
+  approx: boolean;
+  pos?: 'osm' | 'track' | 'timetable' | 'none';
+  movedM?: number;
+};
 export type StationGroup = { id: string; city: string; cityAr?: string; variants: Station[]; lat: number; lon: number };
 export type Stop = { station: string; time: string }; // "HH:MM"
 export type Days = 'daily' | 'weekdays' | 'except_sun_holidays' | 'sat' | 'sun' | 'unknown';
 export type Train = { id: string; number: string; name: string; family: string; days: Days; dayNote: string; stops: Stop[] };
 export type RailLine = { id: string; name: string; pts: [number, number][] };
 
+import type { RailNetwork } from '@/lib/rail';
+
 import { CITY_NAMES_AR } from './cityNames.ar';
 
 let stationsPromise: Promise<Station[]> | null = null;
 let timetablePromise: Promise<Train[]> | null = null;
-let railPromise: Promise<RailLine[]> | null = null;
+let railPromise: Promise<RailNetwork> | null = null;
 
 async function getJson<T>(url: string): Promise<T> {
   const res = await fetch(url);
@@ -38,10 +54,10 @@ export function loadTimetable(): Promise<Train[]> {
   return timetablePromise;
 }
 
-/** Loads public/data/rail-lines.json once per page load. */
-export function loadRailLines(): Promise<RailLine[]> {
+/** Loads public/data/rail-network.json (OSM track, built by scripts/build-rail.ts) once per page load. */
+export function loadRailNetwork(): Promise<RailNetwork> {
   if (!railPromise) {
-    railPromise = getJson<{ lines: RailLine[] }>('/data/rail-lines.json').then((d) => d.lines);
+    railPromise = getJson<RailNetwork>('/data/rail-network.json');
     railPromise.catch(() => (railPromise = null));
   }
   return railPromise;

@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test:unit": "tsx --test \"tests/**/unit/*.test.ts\"",
-    "extract:data": "python -I scripts/extract-data.py"
+    "extract:data": "python -I scripts/extract-data.py",
+    "build:rail": "tsx scripts/build-rail.ts"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",
